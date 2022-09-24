@@ -1,7 +1,6 @@
-                                     ![](https://github.com/cecilianomeibel/ProyectoI_DatosII/blob/master/wiki_images/logo_tec.jpg)
-
-
-                                                              Instituto Tecnológico de Costa Rica
+                                     
+                                                             
+                                                             Instituto Tecnológico de Costa Rica
 
                                                               Algoritmos y Estructuras de Datos II
 
