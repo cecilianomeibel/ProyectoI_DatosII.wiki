@@ -1,4 +1,4 @@
-                                            ![](https://github.com/cecilianomeibel/ProyectoI_DatosII/blob/master/wiki_images/logo_tec.jpg)
+                                     ![](https://github.com/cecilianomeibel/ProyectoI_DatosII/blob/master/wiki_images/logo_tec.jpg)
 
 
                                                               Instituto Tecnológico de Costa Rica
