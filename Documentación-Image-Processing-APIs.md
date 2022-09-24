@@ -1,5 +1,9 @@
 ### Breve descripción del problema
-Se debe crear un servidor y un cliente, la información que se va a trabajar serán imagenes en formato jpg, durante el envio de información al volver la imagen deberá tener un filtro aplicado a la imagen, así lo desee el usuario.
+Imagine que se encuentra laborando para una empresa importante y se le ha asignado la tarea de  desarrollar una aplicación capaz de colocar filtros a una serie de imágenes seleccionadas por un usuario. Para ello se debe hacer uso de un protocolo de comunicación cliente-servidor (sockets) donde el cliente será el encargado de recibir las imágenes y enviarlas al servidor para su respectivo procesamiento. Una vez han sido modificadas, el servidor envía al cliente el resultado final, con el objetivo de que este ultimo sea el que interactúe con el usuario y le muestre la imagen con uno de los filtros elegidos. Para este proyecto en particular se tendrá a disposición del usuario 4 filtros: escala de grises, gaussian blur, control de brillo y corrección gamma.  
+Se le comunica que hay un inconveniente en el sistema, el cual impide enviar la imagen de manera completa, pues el ancho de banda es limitado, una solución a este problema es segmentar la imagen y transmitirla en fragmentos a través del cliente al servidor o viceversa. Lo anterior es posible al emplear un algoritmo de paginación.
+El emisor debe enviar la imagen fragmentada y el receptor debe reconstruirla, de forma que se tenga como un solo paquete. Por otro lado, con el fin de desacoplar y generalizar la interacción entre el cliente y el servidor, la comunicación entre ambos módulos se hará a través de APIs, estas interfaces de programación de aplicaciones son módulos de software con una firma definida y se encargan de llevar a cabo una tarea especifica. 
+Finalmente, como garantía de que los APIs aplicados funcionan correctamente y su programación es de calidad, se vuelve necesario generar un conjunto de pruebas unitarias que contrasten los valores resultantes con los valores esperados.
+
 
 ### Diagrama de Clases
 
