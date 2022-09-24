@@ -3,20 +3,20 @@
 
  Algoritmos y Estructuras de Datos II
 
-       Asignación:Proyecto I
+ Asignación:Proyecto I
 
-    Tema:Image Processing API’S
+Tema:Image Processing API’S
 
-         Nombre docente:
+Nombre docente:
 
-      Leonardo Araya Martínez
+Leonardo Araya Martínez
  
-        Nombre estudiantes:
+Nombre estudiantes:
 
-      Meibel Ceciliano Picado 
+Meibel Ceciliano Picado 
 
-        Kevin Lobo Juarez
+Kevin Lobo Juarez
 
-        Fecha de entrega:
+Fecha de entrega:
 
-  Viernes 30 de setiembre de 2022
+Viernes 30 de setiembre de 2022
