@@ -8,7 +8,7 @@ Finalmente, como garantía de que los APIs aplicados funcionan correctamente y s
 
 
 ### Diagrama de Clases
-![Diagrama de Clases Server/Cliente](https://github.com/cecilianomeibel/ProyectoI_DatosII/blob/master/wiki_images/proyecto_I_DatosII.drawio%20(1).png)
+
 
 ### Descripción del funcionamiento del algoritmo de paginación
 Para la implementación del funcionamiento del algoritmo de paginación, consiste en que el programa solo recibirá formatos de imágenes, sea jpg, png, bmp, jpeg como input. Para aplicar el algoritmo es necesario que la imagen pase a la conversión de base64 esto permite que al momento de dividir la imagen se posible pasar la imagen en fragmentos reducidos de la imagen en formato base64, cada uno de los fragmentos pasaran por la conexión de cliente a servidor hasta terminar de construir la imagen en base64 para implementar los filtros. 
